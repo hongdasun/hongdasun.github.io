@@ -7,31 +7,40 @@ redirect_from:
   - /about.html
 ---
 
+<div class="anchor" id="about-me"></div>
+
 About Me
 ======
-Hongda Sun is a Senior Algorithm Researcher at Alibaba Group. He received his Ph.D. from Gaoling School of Artificial Intelligence, Renmin University of China (GSAI, RUC) in 2025, under the supervision of Prof. Rui Yan. His research interests include multimodal reasoning, large language models and intelligent agents, and AI for healthcare. He has published more than 20 papers in CCF-A conferences, focusing on advancing machine intelligent systems with enhanced reasoning and real-world application capabilities.
- 
+Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 2025 from GSAI, Renmin University of China, advised by Prof. Rui Yan. His research interests span video captioning, multimodal reasoning & tool learning, LLMs & intelligent agents, and domain-specific AI applications. He has published 30+ papers at top-tier AI conferences across these areas. Currently, his work focuses on empowering multimodal generative foundation models through multimodal understanding, aiming to build unified omni-modal understanding and generation systems with stronger reasoning and real-world interactive capabilities.
+
+<div class="anchor" id="news"></div>
 
 📢 News
 ======
+- `2026.09:` One paper on generation-assisted ultra-high-resolution remote sensing understanding accepted to NeurIPS 2026 (spotlight). Congratulations to all co-authors!
+- `2026.07:` One paper on a master-level camera control dataset for video generation and editing accepted to MM 2026. Congratulations to all co-authors!
+- `2026.04:` One paper on agentic RLVR in ultra-high-resolution remote sensing understanding accepted to ICML 2026. Congratulations to all co-authors!
+- `2026.04:` One paper on diagram parsing for plane and solid geometry reasoning accepted to ACL 2026. Congratulations to all co-authors!
+- `2025.05:` One paper on LLM-empowered online job seeking and recruiting accepted to KDD 2025 (Oral presentation). Congratulations to all co-authors!
+- `2025.05:` Two papers on medical dialogue generation and a situated TTS dataset accepted to ACL 2025. Congratulations to all co-authors!
+- `2024.12:` One paper about the multi-role LLMs for fact-checking accepted to AAAI 2025 (Oral presentation). Congratulations to all co-authors!
+- `2024.10:` One paper on the GUI multi-agent framework accepted to KDD 2025 (Aug cycle). Congratulations to all co-authors!
+- `2024.05:` Two papers on LLM-based reasoning and GUI agent benchmark accepted by ACL 2024 main conference. Congratulations to all co-authors!
+- `2024.02:` One paper about multi-role LLMs for open-domain QA accepted to WWW 2024 (Oral presentation). Congratulations to all co-authors!
+
+<div class="anchor" id="services"></div>
+
+⭐ Services
+======
+- `2026.12:` Invited to serve as a Reviewer for ICML 2027.
 - `2026.03:` Invited to serve as a Reviewer for KDD 2026.
 - `2026.02:` Invited to serve as a Reviewer for ICML 2026.
 - `2026.01:` Invited to serve as a Reviewer for ACL ARR 2026.
 - `2025.10:` Invited to serve as a Reviewer of ICLR 2026.
 - `2025.08:` Invited to serve as a Reviewer of WWW 2026.
-- `2025.05:` One paper on LLM-empowered online job seeking and recruiting accepted to KDD 2025 (Oral presentation). Congratulations to all co-authors!
-- `2025.05:` Two papers on medical dialogue generation and a situated TTS dataset accepted to ACL 2025. Congratulations to all co-authors!
-- `2025.01:` Invited to serve as a Reviewer for KDD 2025 (Feb cycle).
-- `2024.12:` Invited to serve as a Reviewer for ICML 2025.
-- `2024.12:` One paper about the multi-role LLMs for fact-checking accepted to AAAI 2025 (Oral presentation). Congratulations to all co-authors!
-- `2024.12:` Invited to serve on the Program committee for WWW 2025.
-- `2024.10:` One paper on the GUI multi-agent framework accepted to KDD 2025 (Aug cycle). Congratulations to all co-authors!
-- `2024.10:` Invited to serve as a Reviewer for ICLR 2025.
-- `2024.05:` Two papers on LLM-based reasoning and GUI agent benchmark accepted by ACL 2024 main conference. Congratulations to all co-authors!
-- `2024.02:` One paper about multi-role LLMs for open-domain QA accepted to WWW 2024 (Oral presentation). Congratulations to all co-authors!
+- `2025.01:` Invited to serve as a Reviewer for KDD 2025.
 
-
----
+<div class="anchor" id="publications"></div>
 
 📝 Main Publications
 ======
