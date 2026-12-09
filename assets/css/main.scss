@@ -39,3 +39,17 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* ==========================================================================
+   Publications venue badges (style reference: qizhipei.github.io)
+   ========================================================================== */
+#publications ~ ul li > code:first-child {
+  padding: 0.15em 0.5em;
+  background-color: #337ab7;
+  border-radius: 3px;
+  color: #fff;
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-size: 0.78em;
+  font-weight: 600;
+  white-space: nowrap;
+}

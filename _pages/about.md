@@ -35,33 +35,33 @@ Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 
 
 ### 🧠 Multimodal Understanding & Reasoning
 
-- *ACL 2024*, CCF-A. DetermLR: Augmenting LLM-based Logical Reasoning from Indeterminacy to Determinacy. **Hongda Sun**, Weikai Xu, Wei Liu, Jian Luan, Bin Wang, Shuo Shang, Ji-Rong Wen, Rui Yan.
+- `ACL 2024` DetermLR: Augmenting LLM-based Logical Reasoning from Indeterminacy to Determinacy. **Hongda Sun**, Weikai Xu, Wei Liu, Jian Luan, Bin Wang, Shuo Shang, Ji-Rong Wen, Rui Yan.
 
-- *NeurIPS 2026 spotlight*, CCF-A. GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing? Fengxiang Wang, Yueying Li, Mingshuo Chen, ..., **Hongda Sun**, ..., Long Lan.
+- `NeurIPS 2026 spotlight` GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing? Fengxiang Wang, Yueying Li, Mingshuo Chen, ..., **Hongda Sun**, ..., Long Lan.
 
-- *ICML 2026*, CCF-A. Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. Fengxiang Wang, Mingshuo Chen, Yueying Li, ..., **Hongda Sun**, ..., Bo Du.
+- `ICML 2026` Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. Fengxiang Wang, Mingshuo Chen, Yueying Li, ..., **Hongda Sun**, ..., Bo Du.
 
-- *ACL 2026*, CCF-A. Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language. Peijie Wang, Ming-Liang Zhang, Jun Cao, ..., **Hongda Sun**, ..., Cheng-Lin Liu.
+- `ACL 2026` Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language. Peijie Wang, Ming-Liang Zhang, Jun Cao, ..., **Hongda Sun**, ..., Cheng-Lin Liu.
 
 ### 🤖 LLMs & Intelligent Agents
 
-- *KDD 2025 oral*, CCF-A. MockLLM: A Multi-Agent Behavior Collaboration Framework for Online Job Seeking and Recruiting. **Hongda Sun**, Hongzhan Lin, Haiyu Yan, Yang Song, Xin Gao, Rui Yan.
+- `KDD 2025 oral` MockLLM: A Multi-Agent Behavior Collaboration Framework for Online Job Seeking and Recruiting. **Hongda Sun**, Hongzhan Lin, Haiyu Yan, Yang Song, Xin Gao, Rui Yan.
 
-- *WWW 2024 oral*, CCF-A. Harnessing multi-role capabilities of large language models for open-domain question answering. **Hongda Sun**, Yuxuan Liu, Chengwei Wu, Haiyu Yan, Cheng Tai, Xin Gao, Shuo Shang, Rui Yan.
+- `WWW 2024 oral` Harnessing multi-role capabilities of large language models for open-domain question answering. **Hongda Sun**, Yuxuan Liu, Chengwei Wu, Haiyu Yan, Cheng Tai, Xin Gao, Shuo Shang, Rui Yan.
 
-- *KDD 2025*, CCF-A. MobileSteward: Integrating Multiple App-Oriented Agents with Self-Evolution to Automate Cross-App Instructions. Yuxuan Liu*, **Hongda Sun**\*, Wei Liu, Jian Luan, Bo Du, Rui Yan.
+- `KDD 2025` MobileSteward: Integrating Multiple App-Oriented Agents with Self-Evolution to Automate Cross-App Instructions. Yuxuan Liu*, **Hongda Sun**\*, Wei Liu, Jian Luan, Bo Du, Rui Yan.
 
-- *ACL 2024*, CCF-A. Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents. Shihan Deng*, Weikai Xu*, **Hongda Sun**\*, Wei Liu, Tao Tan, Liujianfeng, Ang Li, Jian Luan, Bin Wang, Rui Yan, Shuo Shang.
+- `ACL 2024` Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents. Shihan Deng*, Weikai Xu*, **Hongda Sun**\*, Wei Liu, Tao Tan, Liujianfeng, Ang Li, Jian Luan, Bin Wang, Rui Yan, Shuo Shang.
 
 ### 🏥 Domain-specific AI
 
-- *ACL 2025*, CCF-A. Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment. **Hongda Sun**, Jiaren Peng, Wenzhong Yang, Liang He, Bo Du, Rui Yan.
+- `ACL 2025` Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment. **Hongda Sun**, Jiaren Peng, Wenzhong Yang, Liang He, Bo Du, Rui Yan.
 
-- *AAAI 2024*, CCF-A. Collaborative synthesis of patient records through multi-visit health state inference. **Hongda Sun**, Hongzhan Lin, Rui Yan.
+- `AAAI 2024` Collaborative synthesis of patient records through multi-visit health state inference. **Hongda Sun**, Hongzhan Lin, Rui Yan.
 
-- *NeurIPS 2022*, CCF-A. Debiased, longitudinal and coordinated drug recommendation through multi-visit clinic records. **Hongda Sun**, Shufang Xie, Shuqi Li, Yuhan Chen, Ji-Rong Wen, Rui Yan.
+- `NeurIPS 2022` Debiased, longitudinal and coordinated drug recommendation through multi-visit clinic records. **Hongda Sun**, Shufang Xie, Shuqi Li, Yuhan Chen, Ji-Rong Wen, Rui Yan.
 
-- *ACL 2025*, CCF-A. DNASpeech: A Contextualized and Situated Text-to-Speech Dataset with Dialogues, Narratives and Actions. Chuanqi Cheng*, **Hongda Sun**\*, Xinrong Hu, Rui Yan.
+- `ACL 2025` DNASpeech: A Contextualized and Situated Text-to-Speech Dataset with Dialogues, Narratives and Actions. Chuanqi Cheng*, **Hongda Sun**\*, Xinrong Hu, Rui Yan.
 
 
 <!-- 
