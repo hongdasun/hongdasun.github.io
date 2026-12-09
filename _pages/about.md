@@ -13,7 +13,7 @@ About Me
 ======
 Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 2025 from GSAI, Renmin University of China, advised by Prof. Rui Yan. His research interests span video captioning, multimodal reasoning & tool learning, LLMs & intelligent agents, and domain-specific AI applications. He has published 30+ papers at top-tier AI conferences across these areas. 
 
-Currently, his work focuses on empowering multimodal generative foundation models through multimodal understanding, aiming to build unified omni-modal understanding and generation systems with stronger reasoning and real-world interactive capabilities.
+Currently, his work focuses on empowering multimodal generative foundation models through multimodal understanding & reasoning techniques, aiming to build unified omni-modal understanding and generation systems with stronger reasoning and real-world interactive capabilities.
 
 <div class="anchor" id="news"></div>
 
