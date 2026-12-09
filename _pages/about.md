@@ -28,39 +28,26 @@ Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 
 - `2024.05:` Two papers on LLM-based reasoning and GUI agent benchmark accepted by ACL 2024 main conference. Congratulations to all co-authors!
 - `2024.02:` One paper about multi-role LLMs for open-domain QA accepted to WWW 2024 (Oral presentation). Congratulations to all co-authors!
 
-<div class="anchor" id="services"></div>
-
-⭐ Services
-======
-- Reviewer: ICML, NeurIPS, ICLR, ARR, KDD, WWW
-
-<div class="anchor" id="experience"></div>
-
-💻 Experience
-======
-- `2025.07 - Present:` Technical Researcher, Alibaba Group.
-- `2024.11 - 2025.06:` Research Intern, Baichuan AI.
-- `2023.03 - 2024.10:` Research Intern, Xiaomi AI Lab.
-- `2021.06 - 2021.12:` Research Intern, Microsoft Research Asia (MSRA).
-
 <div class="anchor" id="publications"></div>
 
-📝 Main Publications
+📝 Publications
 ======
 
-### 🎬 Multimodal Reasoning
-
-- Chuanqi Cheng*, **Hongda Sun**\*, Xinrong Hu, Rui Yan. DNASpeech: A Contextualized and Situated Text-to-Speech Dataset with Dialogues, Narratives and Actions. *ACL 2025*, CCF-A
-
-### 🤖 LLM-based Agents
-
-- **Hongda Sun**, Hongzhan Lin, Haiyu Yan, Yang Song, Xin Gao, Rui Yan. MockLLM: A Multi-Agent Behavior Collaboration Framework for Online Job Seeking and Recruiting. *KDD 2025 oral*, CCF-A
+### 🧠 Multimodal Understanding & Reasoning
 
 - **Hongda Sun**, Weikai Xu, Wei Liu, Jian Luan, Bin Wang, Shuo Shang, Ji-Rong Wen, Rui Yan. DetermLR: Augmenting LLM-based Logical Reasoning from Indeterminacy to Determinacy. *ACL 2024*, CCF-A
 
-- **Hongda Sun**, Yuxuan Liu, Chengwei Wu, Haiyu Yan, Cheng Tai, Xin Gao, Shuo Shang, Rui Yan. Harnessing multi-role capabilities of large language models for open-domain question answering. *WWW 2024 oral*, CCF-A
+- Fengxiang Wang, Yueying Li, Mingshuo Chen, ..., **Hongda Sun**, ..., Long Lan. GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing? *NeurIPS 2026 spotlight*, CCF-A
 
-- **Hongda Sun**, Quan Tu, Jinpeng Li, Rui Yan. Convntm: conversational neural topic model. *AAAI 2023*, CCF-A
+- Fengxiang Wang, Mingshuo Chen, Yueying Li, ..., **Hongda Sun**, ..., Bo Du. Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. *ICML 2026*, CCF-A
+
+- Peijie Wang, Ming-Liang Zhang, Jun Cao, ..., **Hongda Sun**, ..., Cheng-Lin Liu. Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language. *ACL 2026*, CCF-A
+
+### 🤖 LLMs & Intelligent Agents
+
+- **Hongda Sun**, Hongzhan Lin, Haiyu Yan, Yang Song, Xin Gao, Rui Yan. MockLLM: A Multi-Agent Behavior Collaboration Framework for Online Job Seeking and Recruiting. *KDD 2025 oral*, CCF-A
+
+- **Hongda Sun**, Yuxuan Liu, Chengwei Wu, Haiyu Yan, Cheng Tai, Xin Gao, Shuo Shang, Rui Yan. Harnessing multi-role capabilities of large language models for open-domain question answering. *WWW 2024 oral*, CCF-A
 
 - Yuxuan Liu*, **Hongda Sun**\*, Wei Liu, Jian Luan, Bo Du, Rui Yan. MobileSteward: Integrating Multiple App-Oriented Agents with Self-Evolution to Automate Cross-App Instructions. *KDD 2025*, CCF-A
 
@@ -73,6 +60,8 @@ Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 
 - **Hongda Sun**, Hongzhan Lin, Rui Yan. Collaborative synthesis of patient records through multi-visit health state inference. *AAAI 2024*, CCF-A
 
 - **Hongda Sun**, Shufang Xie, Shuqi Li, Yuhan Chen, Ji-Rong Wen, Rui Yan. Debiased, longitudinal and coordinated drug recommendation through multi-visit clinic records. *NeurIPS 2022*, CCF-A
+
+- Chuanqi Cheng*, **Hongda Sun**\*, Xinrong Hu, Rui Yan. DNASpeech: A Contextualized and Situated Text-to-Speech Dataset with Dialogues, Narratives and Actions. *ACL 2025*, CCF-A
 
 
 <!-- 
