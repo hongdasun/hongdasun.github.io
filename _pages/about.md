@@ -11,7 +11,9 @@ redirect_from:
 
 About Me
 ======
-Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 2025 from GSAI, Renmin University of China, advised by Prof. Rui Yan. His research interests span video captioning, multimodal reasoning & tool learning, LLMs & intelligent agents, and domain-specific AI applications. He has published 30+ papers at top-tier AI conferences across these areas. Currently, his work focuses on empowering multimodal generative foundation models through multimodal understanding, aiming to build unified omni-modal understanding and generation systems with stronger reasoning and real-world interactive capabilities.
+Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 2025 from GSAI, Renmin University of China, advised by Prof. Rui Yan. His research interests span video captioning, multimodal reasoning & tool learning, LLMs & intelligent agents, and domain-specific AI applications. He has published 30+ papers at top-tier AI conferences across these areas. 
+
+Currently, his work focuses on empowering multimodal generative foundation models through multimodal understanding, aiming to build unified omni-modal understanding and generation systems with stronger reasoning and real-world interactive capabilities.
 
 <div class="anchor" id="news"></div>
 
@@ -37,11 +39,11 @@ Hongda Sun is a Technical Researcher at Alibaba Group. He received his Ph.D. in 
 
 - `ACL 2024` DetermLR: Augmenting LLM-based Logical Reasoning from Indeterminacy to Determinacy. **Hongda Sun**, Weikai Xu, Wei Liu, Jian Luan, Bin Wang, Shuo Shang, Ji-Rong Wen, Rui Yan.
 
-- `NeurIPS 2026 spotlight` GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing? Fengxiang Wang, Yueying Li, Mingshuo Chen, ..., **Hongda Sun**, ..., Long Lan.
+- `NeurIPS 2026 spotlight` GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing? Fengxiang Wang, Yueying Li, ..., **Hongda Sun**, ..., Long Lan.
 
-- `ICML 2026` Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. Fengxiang Wang, Mingshuo Chen, Yueying Li, ..., **Hongda Sun**, ..., Bo Du.
+- `ICML 2026` Text Before Vision: Staged Knowledge Injection Matters for Agentic RLVR in Ultra-High-Resolution Remote Sensing Understanding. Fengxiang Wang, Mingshuo Chen, ..., **Hongda Sun**, ..., Bo Du.
 
-- `ACL 2026` Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language. Peijie Wang, Ming-Liang Zhang, Jun Cao, ..., **Hongda Sun**, ..., Cheng-Lin Liu.
+- `ACL 2026` Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language. Peijie Wang, Ming-Liang Zhang, ..., **Hongda Sun**, ..., Cheng-Lin Liu.
 
 ### 🤖 LLMs & Intelligent Agents
 
